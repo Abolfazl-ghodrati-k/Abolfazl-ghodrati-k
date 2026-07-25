@@ -1,9 +1,7 @@
 
 # Hi , im a Developer🤩
 
-I'm an avid hiker and have summited several peaks in the Pacific Northwest. `FUN`
-
-Also im a Typescript - Javascript developer, expert in React, Next, Remix ---> Check repositories for more information
+ A Typescript - Javascript developer, expert in React, Next, Remix ---> Check repositories for more information
 
 it has been 5 years that i'm gaining experience as a front-end developer
 

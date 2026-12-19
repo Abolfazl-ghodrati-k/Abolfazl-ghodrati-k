@@ -1,30 +1,23 @@
 ![Abolfazl Ghodrati | Senior Front-End Engineer](./assets/profile-banner-blue.svg)
 
-I’m a senior front-end engineer with 5+ years building e-commerce and SaaS products with React, Next.js, and TypeScript.
+I’m a senior front-end engineer with 5+ years building e-commerce and SaaS products with React, Next.js, and TypeScript. I focus on making web apps faster and more reliable.
 
-### TapsiShop / Web performance
+## TapsiShop / Web performance
 
-- **Faster server response:** Added CDN caching for product and landing pages while keeping city-specific content separate.
-- **Less main-thread blocking:** Improved Lighthouse lab performance and reduced Total Blocking Time.
-- **More reliable under load:** Reduced redundant session requests and used load tests to track down server memory growth.
+- **Faster server response:** CDN caching brought time to first byte from about **1 s to 200 ms** on product and landing pages while keeping city-specific content separate.
+- **Less main-thread blocking:** Lighthouse performance went from **40 to 90** in lab tests, with roughly **50% lower Total Blocking Time**.
+- **Reliability under load:** Reduced redundant session requests and used load tests to track down server memory growth.
 
 I also own the front-end search experience at [TapsiShop](https://tapsi.shop/).
 
+![TapsiShop performance comparison: Lighthouse lab score rose from 40 to 90; time to first byte fell from about 1 second to about 200 milliseconds.](./assets/tapsishop-performance-blue.svg)
+
+## Barchinet / Front-end leadership
+
+Led front-end delivery across the employer, architect, and admin portals. The work covered onboarding, bookings, document tracking, and payments, plus role-based admin tools for monitoring workflows and assigning work. I partnered with product, design, and backend teams to keep those workflows consistent across devices and languages.
+
+## Independent project / E-commerce search engine
+
+I’m building a multi-tenant search engine for e-commerce catalogs. Each shop can index and search its own catalog with its own search configuration. PostgreSQL holds the catalog data, and background workers build searchable indexes in OpenSearch. My focus is on ranking relevant products and measuring query performance before opening it up to production traffic.
+
 [LinkedIn](https://www.linkedin.com/in/abolfaz-ghodrati/) · [GitHub repositories](https://github.com/Abolfazl-ghodrati-k?tab=repositories)
-
-## Selected work
-
-| Project | What I built |
-| :--- | :--- |
-| [Abolfazl-book](https://github.com/Abolfazl-ghodrati-k/Abolfazl-book) | A TypeScript storefront for browsing books. |
-| [Abolfazl Note](https://github.com/Abolfazl-ghodrati-k/Abolfazl_Note) | A note-taking PWA built with Next.js, TypeScript, and Tiptap. |
-| [jobFinder](https://github.com/Abolfazl-ghodrati-k/jobFinder) | A full-stack job search app built with TypeScript and Supabase. |
-| [Depicter](https://depicter.com) | A WordPress visual builder I contributed to at Averta. |
-
-![GitHub stars in December 2026: Abolfazl-book 13, Abolfazl Note 3, and jobFinder 3.](./assets/project-stars-blue.svg)
-
-## What I work with
-
-- **Front end:** React, Next.js, TypeScript, TanStack Query, Zustand
-- **Performance:** rendering and hydration, service workers, CDN caching, Sentry
-- **Search and backend:** OpenSearch, Node.js, Go, Redis

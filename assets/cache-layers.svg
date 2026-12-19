@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="186" viewBox="0 0 880 186" role="img" aria-labelledby="title description">
+  <title id="title">Web caching at three layers</title>
+  <desc id="description">A conceptual request path from browser caches to CDN edge caches and application caches.</desc>
+  <rect width="880" height="186" fill="#121310"/>
+  <rect x="1" y="1" width="878" height="184" fill="none" stroke="#484b42" stroke-width="2"/>
+  <text x="30" y="48" fill="#f1f3eb" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="900">CACHE LAYERS</text>
+  <text x="850" y="48" text-anchor="end" fill="#b9c1ae" font-family="monospace" font-size="16">CONCEPTUAL REQUEST PATH</text>
+  <path d="M30 66H850" stroke="#484b42" stroke-width="2"/>
+  <rect x="30" y="87" width="236" height="70" fill="#c6ff32" stroke="#c6ff32" stroke-width="2"/><text x="45" y="115" fill="#121310" font-family="monospace" font-weight="700" font-size="20">BROWSER</text><text x="45" y="141" fill="#121310" font-family="monospace" font-size="17">Service worker</text>
+  <rect x="322" y="87" width="236" height="70" fill="#1d2118" stroke="#c6ff32" stroke-width="2"/><text x="337" y="115" fill="#c6ff32" font-family="monospace" font-weight="700" font-size="20">EDGE</text><text x="337" y="141" fill="#dce2d2" font-family="monospace" font-size="17">CDN cache</text>
+  <rect x="614" y="87" width="236" height="70" fill="#1d2118" stroke="#c6ff32" stroke-width="2"/><text x="629" y="115" fill="#c6ff32" font-family="monospace" font-weight="700" font-size="20">APPLICATION</text><text x="629" y="141" fill="#dce2d2" font-family="monospace" font-size="17">Next.js cache</text>
+  <path d="M277 122H309M301 114L309 122L301 130M569 122H601M593 114L601 122L593 130" fill="none" stroke="#c6ff32" stroke-width="2"/>
+</svg>

@@ -1,4 +1,4 @@
-![Abolfazl Ghodrati | Senior Front-End Engineer](./assets/profile-banner.svg)
+![Abolfazl Ghodrati | Senior Front-End Engineer](./assets/profile-banner-trace.svg)
 
 I’m a senior front-end engineer with 5+ years building e-commerce and SaaS products with React, Next.js, and TypeScript.
 

@@ -1,6 +1,14 @@
 ![Abolfazl Ghodrati | Senior Front-End Engineer](./assets/profile-banner.svg)
 
-I’m a senior front-end engineer with 5+ years building e-commerce and SaaS products. At [TapsiShop](https://tapsi.shop/), I own the front-end search experience. I work mostly in React, Next.js, and TypeScript, with a focus on web performance, caching, and reliable user interfaces.
+I’m a senior front-end engineer with 5+ years building e-commerce and SaaS products with React, Next.js, and TypeScript.
+
+### TapsiShop / Web performance
+
+- **Faster server response:** Added CDN caching for product and landing pages while keeping city-specific content separate.
+- **Less main-thread blocking:** Improved Lighthouse lab performance and reduced Total Blocking Time.
+- **More reliable under load:** Reduced redundant session requests and used load tests to track down server memory growth.
+
+I also own the front-end search experience at [TapsiShop](https://tapsi.shop/).
 
 [LinkedIn](https://www.linkedin.com/in/abolfaz-ghodrati/) · [GitHub repositories](https://github.com/Abolfazl-ghodrati-k?tab=repositories)
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="218" viewBox="0 0 880 218" role="img" aria-labelledby="title desc">
+  <title id="title">Abolfazl Ghodrati</title>
+  <desc id="desc">Senior Front-End Engineer</desc>
+  <rect width="880" height="218" fill="#0c1930"/>
+  <rect x="1" y="1" width="878" height="216" fill="none" stroke="#304769" stroke-width="2"/>
+  <rect x="43" y="51" width="44" height="4" fill="#69adff"/>
+  <text x="40" y="122" fill="#f3f7ff" font-family="Arial, Helvetica, sans-serif" font-size="63" font-weight="800" letter-spacing="-2">Abolfazl Ghodrati</text>
+  <text x="43" y="166" fill="#8fc2ff" font-family="Arial, Helvetica, sans-serif" font-size="25">Senior Front-End Engineer</text>
+</svg>

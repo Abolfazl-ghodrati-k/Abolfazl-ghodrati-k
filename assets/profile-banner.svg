@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="312" viewBox="0 0 880 312" role="img" aria-labelledby="title description">
+  <title id="title">Abolfazl Ghodrati</title>
+  <desc id="description">Senior front-end engineer working on search, commerce, and web performance.</desc>
+  <rect width="880" height="312" fill="#121310"/>
+  <rect x="1" y="1" width="878" height="310" fill="none" stroke="#484b42" stroke-width="2"/>
+  <path d="M22 22H858M22 72H858M22 247H858" fill="none" stroke="#484b42" stroke-width="2"/>
+  <rect x="32" y="34" width="12" height="12" fill="#c6ff32"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" font-weight="700" fill="#dfe4d5">
+    <text x="55" y="46">ENGINEERING / 00</text>
+    <text x="847" y="46" text-anchor="end">GITHUB PROFILE</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="900" letter-spacing="-3">
+    <text x="27" y="151" fill="#f1f3eb">ABOLFAZL</text>
+    <text x="27" y="232" fill="#c6ff32">GHODRATI</text>
+  </g>
+  <g transform="translate(685 93)">
+    <path d="M0 0H158V137H0Z" fill="none" stroke="#6b7063" stroke-width="2"/>
+    <path d="M0 46H158M0 92H158M52 0V137M105 0V137" stroke="#35392f" stroke-width="2"/>
+    <path d="M28 105L118 29M76 29H118V71" fill="none" stroke="#c6ff32" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter"/>
+  </g>
+  <text x="32" y="283" fill="#f1f3eb" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="19" font-weight="700">SENIOR FRONT-END ENGINEER</text>
+  <text x="847" y="283" text-anchor="end" fill="#aeb6a1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">SEARCH / COMMERCE / PERFORMANCE</text>
+</svg>

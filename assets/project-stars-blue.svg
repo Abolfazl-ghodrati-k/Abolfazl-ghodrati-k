@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="316" viewBox="0 0 880 316" role="img" aria-labelledby="title description">
+  <title id="title">GitHub stars on selected public repositories</title>
+  <desc id="description">Snapshot, December 2026: Abolfazl-book 13 stars, Abolfazl Note 3, jobFinder 3.</desc>
+  <rect width="880" height="316" fill="#0c1930"/>
+  <rect x="1" y="1" width="878" height="314" fill="none" stroke="#304769" stroke-width="2"/>
+  <text x="30" y="53" fill="#f3f7ff" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="900">PUBLIC REPO STARS</text>
+  <text x="849" y="51" fill="#b7c9e6" font-family="monospace" font-size="17" text-anchor="end">DEC 2026 SNAPSHOT</text>
+  <path d="M30 78H850" stroke="#304769" stroke-width="2"/>
+  <path d="M275 99V255" stroke="#778eac" stroke-width="2"/><text x="275" y="286" text-anchor="middle" fill="#b7c9e6" font-family="monospace" font-size="19">0</text>
+  <path d="M445 99V255" stroke="#263956" stroke-width="2"/><text x="445" y="286" text-anchor="middle" fill="#b7c9e6" font-family="monospace" font-size="19">5</text>
+  <path d="M615 99V255" stroke="#263956" stroke-width="2"/><text x="615" y="286" text-anchor="middle" fill="#b7c9e6" font-family="monospace" font-size="19">10</text>
+  <path d="M785 99V255" stroke="#263956" stroke-width="2"/><text x="785" y="286" text-anchor="middle" fill="#b7c9e6" font-family="monospace" font-size="19">15</text>
+  <text x="31" y="129" fill="#f3f7ff" font-family="monospace" font-size="22" font-weight="700">Abolfazl-book</text><rect x="275" y="108" width="442" height="28" fill="#69adff"/><text x="729" y="129" fill="#f3f7ff" font-family="monospace" font-size="21" font-weight="700">13</text>
+  <text x="31" y="179" fill="#f3f7ff" font-family="monospace" font-size="22" font-weight="700">Abolfazl Note</text><rect x="275" y="158" width="102" height="28" fill="#4384d3"/><text x="389" y="179" fill="#f3f7ff" font-family="monospace" font-size="21" font-weight="700">3</text>
+  <text x="31" y="229" fill="#f3f7ff" font-family="monospace" font-size="22" font-weight="700">jobFinder</text><rect x="275" y="208" width="102" height="28" fill="#4384d3"/><text x="389" y="229" fill="#f3f7ff" font-family="monospace" font-size="21" font-weight="700">3</text>
+</svg>
